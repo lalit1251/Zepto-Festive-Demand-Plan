@@ -1,0 +1,37 @@
+Python cross-check started successfully.
+Total joined sales records: 1760
+
+BASELINE AND UPLIFT VALIDATION
+SKU 1: OK
+SKU 2: OK
+SKU 3: OK
+SKU 4: OK
+SKU 5: OK
+SKU 6: OK
+SKU 7: OK
+SKU 8: OK
+SKU 9: OK
+SKU 10: OK
+SKU 11: OK
+SKU 12: OK
+SKU 13: OK
+SKU 14: OK
+SKU 15: OK
+SKU 16: OK
+SKU 17: OK
+SKU 18: OK
+SKU 19: OK
+SKU 20: OK
+
+STOCKOUT INCIDENCE VALIDATION
+Festive: 22.50% (18/80)
+Regular: 6.01% (101/1680)
+
+CATEGORY UPLIFT VALIDATION
+Dry Fruits & Gifting: 2.0771
+Pooja & Decor: 3.0651
+Snacks & Beverages: 1.4270
+Sweets & Mithai: 2.4028
+
+FINAL RESULT
+ALL CHECKS PASSED
